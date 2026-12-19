@@ -24,6 +24,15 @@ flowchart LR
 | CHR01 | MikroTik CHR | Router, DHCP, NAT, servidor PPPoE y cliente RADIUS | 192.168.226.254 |
 | Cliente | Windows 11 | Prueba de conexión PPPoE | DHCP |
 
+## Versiones
+
+|Componente |	Versión |
+|-----------|---------|
+|Windows | Server	2022 |
+|Rocky Linux	| 9.9 |
+|FreeIPA	| 4.12.2 |
+|FreeRADIUS	| 3.0.21 |
+
 ## Tecnologías
 
 Windows Server (AD DS, DNS, NPS), PowerShell, Rocky Linux 9, FreeIPA, FreeRADIUS, LDAP, RADIUS, MS-CHAPv2, MikroTik RouterOS, PPPoE, VirtualBox.
@@ -101,7 +110,7 @@ También: cuenta de servicio LDAP de solo lectura, EAP-TLS o PEAP con certificad
 
 ## Seguridad
 
-Todas las contraseñas y secretos compartidos de este repositorio fueron reemplazados por marcadores. No reutilices claves de laboratorio en entornos reales.
+Todas las contraseñas y secretos compartidos de este repositorio fueron reemplazados por marcadores.
 
 ## Autores
 
